@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Online Products</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(-45deg,#ff9a9e,#fad0c4,#a1c4fd,#c2e9fb);
+    background-size:400% 400%;
+    animation: gradientBG 12s ease infinite;
+    padding-bottom:50px;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Navbar */
+.navbar{
+    background:rgba(0,0,0,0.7);
+    padding:15px;
+    text-align:center;
+    color:white;
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+/* Heading */
+header{
+    text-align:center;
+    padding:30px 20px;
+    color:#fff;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* Product Container */
+.product-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:20px;
+}
+
+/* Card */
+.product-card{
+    width:260px;
+    padding:15px;
+    border-radius:20px;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.25);
+    box-shadow:0 8px 25px rgba(0,0,0,0.2);
+    text-align:center;
+    transition:0.4s;
+}
+
+.product-card:hover{
+    transform:translateY(-12px) scale(1.03);
+}
+
+/* Image */
+.product-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.product-card:hover img{
+    transform:scale(1.1);
+}
+
+/* Title */
+.product-card h2{
+    margin:10px 0;
+    font-size:18px;
+}
+
+/* Price */
+.price{
+    font-weight:bold;
+    font-size:20px;
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+/* Button */
+.product-card button{
+    padding:10px 20px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(45deg,#ff416c,#ff4b2b);
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.product-card button:hover{
+    transform:scale(1.1);
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    margin-top:40px;
+    padding:20px;
+    background:rgba(0,0,0,0.7);
+    color:white;
+}
+
+.discount{
+    color:yellow;
+    font-size:20px;
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">🛍️ Fashion World Store</div>
+
+<header>
+<h1>Featured Products</h1>
+<p>Premium Quality | 45% Mega Discount | Limited Time Offer</p>
+<p class="discount">🔥 Hurry Up Before Stock Ends! 🔥</p>
+</header>
+
+<div class="product-container">
+
+<div class="product-card">
+<img src="https://images.pexels.com/photos/31552020/pexels-photo-31552020.jpeg" alt="Skin Care Kit">
+<h2>Skin Care Kit</h2>
+<p class="price">$100</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.pexels.com/photos/28720745/pexels-photo-28720745.jpeg" alt="Dior Perfume">
+<h2>Dior Perfume</h2>
+<p class="price">$180</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.pexels.com/photos/34593935/pexels-photo-34593935.jpeg" alt="Heels">
+<h2>Heels</h2>
+<p class="price">$750</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.pexels.com/photos/9561297/pexels-photo-9561297.jpeg" alt="Hublot Watch">
+<h2>Hublot Watch</h2>
+<p class="price">$30000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.pexels.com/photos/30466736/pexels-photo-30466736.jpeg" alt="Samsung Mobile">
+<h2>Samsung Galaxy S25 Ultra</h2>
+<p class="price">$1200</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src=" https://images.pexels.com/photos/12628400/pexels-photo-12628400.jpeg " alt="Man's Shoe">
+<h2>Man's Shoe</h2>
+<p class="price">$1200</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.pexels.com/photos/13042065/pexels-photo-13042065.jpeg " alt="YSL Bag">
+<h2>YSL Bag</h2>
+<p class="price">$1200</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://images.pexels.com/photos/12901704/pexels-photo-12901704.jpeg "Sunglasses">
+<h2> Sunglasses</h2>
+<p class="price">$1200</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src=" https://images.pexels.com/photos/6716442/pexels-photo-6716442.jpeg " alt="Jewelry">
+<h2>Jewelry </h2>
+<p class="price">120</p>
+<button>Add to Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg" alt="Home Decoration">
+<h2>Home Decoration</h2>
+<p class="price">$700</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+<footer>
+© 2026 Luxury Online Store | All Rights Reserved
+</footer>
+
+</body>
+</html>
